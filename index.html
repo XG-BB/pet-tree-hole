@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宠物树洞 - 分享你的宠物故事</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>🐾 宠物树洞</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#cats">猫咪</a></li>
+                <li><a href="#dogs">狗狗</a></li>
+                <li><a href="#others">其他宠物</a></li>
+                <li><a href="#about">关于我们</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>欢迎来到宠物树洞</h2>
+                <p>分享你的宠物故事，发现可爱萌宠</p>
+                <button class="cta-button">开始探索</button>
+            </div>
+        </section>
+
+        <section id="categories" class="categories">
+            <h2>宠物分类</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="cats">
+                    <div class="category-icon">🐱</div>
+                    <h3>猫咪</h3>
+                    <p>探索各种可爱的猫咪</p>
+                </div>
+                <div class="category-card" data-category="dogs">
+                    <div class="category-icon">🐶</div>
+                    <h3>狗狗</h3>
+                    <p>发现忠诚的狗狗朋友</p>
+                </div>
+                <div class="category-card" data-category="others">
+                    <div class="category-icon">🐰</div>
+                    <h3>其他宠物</h3>
+                    <p>兔子、仓鼠、鸟类等</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 宠物展示区域将由JavaScript动态生成 -->
+        <section id="pets-display" class="pets-display">
+            <h2 id="category-title">热门宠物</h2>
+            <div id="pets-grid" class="pets-grid">
+                <!-- 宠物卡片将通过JavaScript动态生成 -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 宠物树洞 - 分享你的宠物故事</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
